@@ -1,0 +1,10 @@
+{
+  "name": "maka-donuts-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page + menu + WhatsApp ordering for Maka Donuts",
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "deploy": "npx vercel --prod"
+  }
+}
